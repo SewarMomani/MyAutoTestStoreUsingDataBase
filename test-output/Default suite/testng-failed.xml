@@ -3,12 +3,12 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="myTestCases.HomePage">
+      <class name="myTestCases.DataBaseTest">
         <methods>
-          <include name="Signup"/>
-          <include name="MySetup"/>
+          <include name="MyBeforeTest"/>
+          <include name="SignupWithDataBase"/>
         </methods>
-      </class> <!-- myTestCases.HomePage -->
+      </class> <!-- myTestCases.DataBaseTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

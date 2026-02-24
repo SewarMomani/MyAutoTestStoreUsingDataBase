@@ -1,37 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+<testng-results ignored="3" total="5" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-17T02:44:19 EET" name="Default suite" finished-at="2026-02-17T02:44:54 EET" duration-ms="34332">
+  <suite started-at="2026-02-23T17:20:30 EET" name="Default suite" finished-at="2026-02-23T17:20:40 EET" duration-ms="9521">
     <groups>
     </groups>
-    <test started-at="2026-02-17T02:44:19 EET" name="Default test" finished-at="2026-02-17T02:44:54 EET" duration-ms="34332">
-      <class name="myTestCases.HomePage">
-        <test-method is-config="true" signature="MySetup()[pri:0, instance:myTestCases.HomePage@44e3a2b2]" started-at="2026-02-17T02:44:19 EET" name="MySetup" finished-at="2026-02-17T02:44:22 EET" duration-ms="2315" status="PASS">
+    <test started-at="2026-02-23T17:20:30 EET" name="Default test" finished-at="2026-02-23T17:20:40 EET" duration-ms="9521">
+      <class name="myTestCases.DataBaseTest">
+        <test-method is-config="true" signature="MyBeforeTest()[pri:0, instance:myTestCases.DataBaseTest@260e86a1]" started-at="2026-02-23T17:20:30 EET" name="MyBeforeTest" finished-at="2026-02-23T17:20:33 EET" duration-ms="2724" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- MySetup -->
-        <test-method signature="Signup()[pri:1, instance:myTestCases.HomePage@44e3a2b2]" started-at="2026-02-17T02:44:22 EET" name="Signup" finished-at="2026-02-17T02:44:30 EET" duration-ms="8670" status="PASS">
+        </test-method> <!-- MyBeforeTest -->
+        <test-method signature="ReadData()[pri:2, instance:myTestCases.DataBaseTest@260e86a1]" started-at="2026-02-23T17:20:33 EET" name="ReadData" finished-at="2026-02-23T17:20:33 EET" duration-ms="51" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- Signup -->
-        <test-method signature="Logout()[pri:2, instance:myTestCases.HomePage@44e3a2b2]" started-at="2026-02-17T02:44:30 EET" name="Logout" finished-at="2026-02-17T02:44:34 EET" duration-ms="3990" status="PASS">
+        </test-method> <!-- ReadData -->
+        <test-method signature="SignupWithDataBase()[pri:3, instance:myTestCases.DataBaseTest@260e86a1]" started-at="2026-02-23T17:20:33 EET" name="SignupWithDataBase" finished-at="2026-02-23T17:20:40 EET" duration-ms="6674" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- Logout -->
-        <test-method signature="LogIn()[pri:3, instance:myTestCases.HomePage@44e3a2b2]" started-at="2026-02-17T02:44:34 EET" name="LogIn" finished-at="2026-02-17T02:44:39 EET" duration-ms="4381" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- LogIn -->
-        <test-method signature="AddRandomItem()[pri:4, instance:myTestCases.HomePage@44e3a2b2]" started-at="2026-02-17T02:44:39 EET" name="AddRandomItem" finished-at="2026-02-17T02:44:48 EET" duration-ms="9118" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- AddRandomItem -->
-        <test-method signature="Checkout()[pri:5, instance:myTestCases.HomePage@44e3a2b2]" started-at="2026-02-17T02:44:48 EET" name="Checkout" finished-at="2026-02-17T02:44:54 EET" duration-ms="5785" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Checkout -->
-      </class> <!-- myTestCases.HomePage -->
+        </test-method> <!-- SignupWithDataBase -->
+      </class> <!-- myTestCases.DataBaseTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
