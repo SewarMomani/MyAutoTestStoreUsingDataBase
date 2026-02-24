@@ -1,8 +1,1 @@
-"# AutomationFullProject" 
-"# AutomationFullProject" 
-"# AutomationFullProject" 
-"# AutomationFullProject" 
-"# AutomationFullProject" 
-"# AutomationFullProject" 
-"# AutomationFullProject" 
 "# MyAutoTestStoreUsingDataBase" 
